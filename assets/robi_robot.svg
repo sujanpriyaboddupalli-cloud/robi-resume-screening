@@ -1,0 +1,75 @@
+<svg viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="robiHead" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f3e8ff"/>
+      <stop offset="100%" stop-color="#ddd6fe"/>
+    </linearGradient>
+    <linearGradient id="robiBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="robiVisor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="robiEyes" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="robiAccents" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Antenna -->
+  <rect x="97" y="16" width="6" height="24" rx="3" fill="#cbd5e1"/>
+  <circle cx="100" cy="16" r="8" fill="#38bdf8"/>
+  <circle cx="98" cy="14" r="2.5" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Ears -->
+  <rect x="25" y="72" width="12" height="26" rx="6" fill="url(#robiAccents)"/>
+  <rect x="163" y="72" width="12" height="26" rx="6" fill="url(#robiAccents)"/>
+
+  <!-- Head -->
+  <rect x="32" y="36" width="136" height="100" rx="46" fill="url(#robiHead)" stroke="#c4b5fd" stroke-width="3.5"/>
+
+  <!-- Visor -->
+  <rect x="48" y="56" width="104" height="62" rx="28" fill="url(#robiVisor)" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Eyes -->
+  <ellipse cx="78" cy="85" rx="12" ry="13" fill="url(#robiEyes)"/>
+  <circle cx="75" cy="81" r="4.5" fill="#ffffff"/>
+  <circle cx="82" cy="88" r="2" fill="#ffffff" opacity="0.8"/>
+
+  <ellipse cx="122" cy="85" rx="12" ry="13" fill="url(#robiEyes)"/>
+  <circle cx="119" cy="81" r="4.5" fill="#ffffff"/>
+  <circle cx="126" cy="88" r="2" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Cheeks -->
+  <ellipse cx="60" cy="104" rx="7" ry="3.5" fill="#f472b6" opacity="0.65"/>
+  <ellipse cx="140" cy="104" rx="7" ry="3.5" fill="#f472b6" opacity="0.65"/>
+
+  <!-- Smiling Mouth -->
+  <path d="M 93 103 Q 100 110 107 103" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Neck -->
+  <rect x="88" y="136" width="24" height="12" rx="4" fill="#cbd5e1"/>
+
+  <!-- Body -->
+  <rect x="48" y="145" width="104" height="76" rx="32" fill="url(#robiBody)" stroke="#c4b5fd" stroke-width="3"/>
+
+  <!-- Chest Core -->
+  <circle cx="100" cy="178" r="15" fill="#f3e8ff" stroke="#a855f7" stroke-width="2"/>
+  <circle cx="100" cy="178" r="8" fill="#38bdf8"/>
+  <path d="M 96 178 L 104 178 M 100 174 L 100 182" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Arms -->
+  <rect x="25" y="152" width="16" height="34" rx="8" fill="url(#robiHead)" stroke="#c4b5fd" stroke-width="2"/>
+  <circle cx="33" cy="190" r="7" fill="url(#robiAccents)"/>
+
+  <rect x="159" y="142" width="16" height="36" rx="8" fill="url(#robiHead)" stroke="#c4b5fd" stroke-width="2"/>
+  <circle cx="167" cy="180" r="7" fill="url(#robiAccents)"/>
+</svg>

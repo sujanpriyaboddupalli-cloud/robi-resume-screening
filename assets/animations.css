@@ -1,0 +1,28 @@
+@keyframes floatRobi {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+@keyframes waveHandRobi {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(18deg); }
+  75% { transform: rotate(-10deg); }
+}
+
+@keyframes pulseGlowRobi {
+  0%, 100% { filter: drop-shadow(0 0 6px #38bdf8); }
+  50% { filter: drop-shadow(0 0 16px #818cf8); }
+}
+
+.robi-float {
+  animation: floatRobi 3.5s ease-in-out infinite;
+}
+
+.robi-wave {
+  animation: waveHandRobi 1.5s ease-in-out infinite;
+  transform-origin: 85% 70%;
+}
+
+.robi-glow {
+  animation: pulseGlowRobi 2.5s ease-in-out infinite;
+}

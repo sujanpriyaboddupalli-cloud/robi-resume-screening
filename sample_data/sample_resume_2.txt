@@ -1,0 +1,30 @@
+Priya Sharma
+Austin, TX • priya.sharma@example.com • github.com/priyasharma-ml
+
+PROFESSIONAL SUMMARY
+Senior Data Scientist and Machine Learning Specialist with 4 years of hands-on experience in predictive analytics, NLP, and deep learning. Strong expertise in Python, Scikit-learn, TensorFlow, Pandas, and SQL. Passionate about transforming raw data into actionable enterprise insights.
+
+CORE SKILLS
+• Languages: Python, SQL, R
+• Machine Learning & AI: Machine Learning, Deep Learning, NLP, Natural Language Processing, Scikit-learn, TensorFlow, Keras
+• Data & Analytics: Pandas, NumPy, Statistics, Data Analysis, Matplotlib, Seaborn, Tableau, Power BI
+• Databases: MySQL, PostgreSQL
+• Soft Skills: Critical Thinking, Problem Solving, Communication, Teamwork
+
+PROFESSIONAL EXPERIENCE
+Data Scientist | Vantage Analytics | 2021 - Present
+• Designed and trained predictive Machine Learning models using Python and Scikit-learn, improving forecast precision by 24%.
+• Built Natural Language Processing (NLP) pipelines for customer sentiment analysis and topic modeling.
+• Performed extensive data cleaning, exploratory data analysis, and feature engineering using Pandas and NumPy.
+• Authored complex SQL queries to extract data from multi-terabyte PostgreSQL and MySQL warehouses.
+• Created executive KPI dashboards using Tableau and Matplotlib for data visualization.
+• Exercised critical thinking and problem solving to resolve high-priority business forecasting bottlenecks.
+
+Junior Machine Learning Engineer | DataCore Labs | 2020 - 2021
+• Developed Deep Learning prototypes with TensorFlow and Python.
+• Automated data extraction pipelines using Pandas and SQL.
+• Collaborated in cross-functional teams to deliver machine learning products on schedule.
+
+EDUCATION
+• M.S. in Data Science & Machine Learning | University of Texas at Austin
+• B.Tech in Information Technology

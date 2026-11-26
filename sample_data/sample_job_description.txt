@@ -1,0 +1,18 @@
+JOB TITLE: Senior AI & Full-Stack Python Engineer
+
+JOB DESCRIPTION:
+We are looking for an innovative Senior AI & Full-Stack Python Engineer to design and scale intelligent enterprise applications. 
+
+Key Responsibilities:
+• Build robust backend microservices and RESTful APIs using Python and FastAPI/Django.
+• Develop responsive and high-performance user interfaces with React and TypeScript.
+• Integrate Machine Learning, NLP models, and Scikit-learn algorithms into production pipelines.
+• Deploy scalable containerized services using Docker, Git CI/CD, and AWS cloud infrastructure.
+• Work with relational databases like PostgreSQL and SQL query optimization.
+• Collaborate with cross-functional teams with effective communication and problem solving.
+
+REQUIRED SKILLS:
+Python, React, FastAPI, Machine Learning, Docker, SQL, Git, Problem Solving
+
+PREFERRED SKILLS:
+TypeScript, PostgreSQL, NLP, AWS, Communication, Scikit-learn

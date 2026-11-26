@@ -1,0 +1,25 @@
+David Kim
+Seattle, WA • david.kim@example.com • github.com/davidkim-ui
+
+PROFESSIONAL SUMMARY
+Frontend Web Developer with 3+ years of experience crafting responsive, visually engaging user interfaces. Specialized in React, JavaScript, HTML5, CSS3, and modern design systems. Dedicated to intuitive user experiences, accessibility, and modern component architecture.
+
+CORE SKILLS
+• Frontend: React, JavaScript, HTML, CSS, Next.js, Tailwind CSS
+• Tools & Version Control: Git, Figma, Webpack, npm
+• Soft Skills: Communication, Collaboration, Teamwork, Time Management
+
+PROFESSIONAL EXPERIENCE
+Frontend Developer | PixelCraft Studios | 2022 - Present
+• Built high-performance responsive web applications using React, JavaScript, HTML, and CSS.
+• Transformed complex Figma UI designs into interactive reusable components with smooth transitions.
+• Managed version control workflows and feature branching using Git.
+• Collaborated closely with product designers and backend engineers through open communication and teamwork.
+
+Junior Web Developer | BrightWave Media | 2021 - 2022
+• Developed landing pages and interactive widgets using HTML, CSS, JavaScript, and React.
+• Fixed cross-browser visual bugs and improved mobile responsiveness.
+• Maintained code quality through Git reviews.
+
+EDUCATION
+• B.A. in Interactive Media & Web Development | University of Washington

@@ -1,0 +1,64 @@
+/* Streamlit Custom Pastel Lavender & Purple SaaS Theme */
+:root {
+  --primary: #8b5cf6;
+  --primary-light: #f3e8ff;
+  --secondary: #6366f1;
+  --accent: #38bdf8;
+  --bg-gradient: linear-gradient(135deg, #fdf4ff 0%, #f5f3ff 50%, #eff6ff 100%);
+  --card-bg: rgba(255, 255, 255, 0.92);
+  --border-color: #e9d5ff;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-gradient);
+  color: #1e293b;
+}
+
+.stApp {
+  background: transparent;
+}
+
+.metric-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 10px 25px -5px rgba(139, 92, 246, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 30px -5px rgba(139, 92, 246, 0.18);
+}
+
+.candidate-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.skill-badge {
+  display: inline-block;
+  background: #ede9fe;
+  color: #6d28d9;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 3px;
+}
+
+.skill-badge-matched {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.skill-badge-missing {
+  background: #fef3c7;
+  color: #92400e;
+}

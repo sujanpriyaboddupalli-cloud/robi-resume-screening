@@ -1,0 +1,31 @@
+Alex Rivera
+San Francisco, CA • alex.rivera@example.com • linkedin.com/in/alexrivera-ai • github.com/alexrivera-dev
+
+PROFESSIONAL SUMMARY
+Results-driven Full-Stack AI Engineer with 5+ years of experience designing scalable intelligent web applications. Expert in Python, FastAPI, and React with proven track record deploying Machine Learning and NLP models in cloud production environments. Adept at agile collaboration, Docker containerization, and SQL database tuning.
+
+CORE SKILLS
+• Programming: Python, TypeScript, JavaScript, SQL, HTML, CSS
+• Frameworks: React, FastAPI, Node.js, Next.js, Django
+• AI / ML: Machine Learning, NLP, Scikit-learn, PyTorch, Hugging Face
+• Cloud & DevOps: Docker, AWS, Git, Linux, CI/CD, Kubernetes
+• Databases: PostgreSQL, MySQL, Redis
+• Professional: Problem Solving, Teamwork, Communication, Agile Scrum
+
+PROFESSIONAL EXPERIENCE
+Senior Full-Stack AI Developer | Synapse AI Solutions | 2022 - Present
+• Engineered low-latency microservices with Python and FastAPI, handling 15M+ daily requests.
+• Developed modern interactive web dashboards with React and TypeScript, boosting client satisfaction by 38%.
+• Integrated Machine Learning text-classification algorithms using Scikit-learn and NLP pipelines for automated document routing.
+• Containerized distributed services using Docker and managed cloud deployments on AWS.
+• Optimized PostgreSQL and SQL queries, reducing database latency by 45%.
+• Mentored junior engineers and practiced agile teamwork and active communication across sprints.
+
+Software Engineer | Apex Systems | 2019 - 2022
+• Built web frontends using React, JavaScript, and HTML/CSS.
+• Designed backend REST APIs in Python and Django with SQL database persistence.
+• Implemented automated testing and Git CI/CD deployment pipelines.
+
+EDUCATION & CERTIFICATIONS
+• B.S. in Computer Science | University of California, Berkeley
+• AWS Certified Solutions Architect - Associate
